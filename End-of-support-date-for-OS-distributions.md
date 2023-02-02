@@ -34,3 +34,21 @@ AIX 7.2 TL4 | 2019-11 | 2022-11-30 |
 AIX 7.2 TL5 | 2020-11 | TBC | 2023-04-28
 AIX 7.3 TL0 | 2021-12 | 2024-12-31 | 2023-03-10
 AIX 7.3 TL1 | 2022-12 | 2025-12-31 | 2023-04-28
+
+# Windows
+- Lifecycle policy: https://learn.microsoft.com/en-us/lifecycle/faq/windows TL;DR: Fixed is minimum 5 years of standard support
+- Search information for a specific version: https://learn.microsoft.com/en-us/lifecycle/products/?products=windows
+
+Version | Policy | Release date | End of support | Extended support | Ref
+--- | --- | --- | --- | --- | ---
+Server 2008 | FIXED | 2008-05-06 | 2015-01-13 | 2020-01-14 | [Ref](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2008)
+Server 2012R2 | FIXED | 2013-11-25 | 2018-10-09 | 2023-10-10 | [Ref](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2012-r2)
+Server 2016 | FIXED | 2016-10-15 | 2022-01-11 | 2027-01-12 | [Ref](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016)
+Server 2019 | FIXED | 2018-11-13 | 2024-01-09 | 2029-01-09 | [Ref](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019)
+Server 2022 | FIXED | 2021-08-18 | 2026-01-13 | 2031-10-14 | [Ref](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2022)
+Windows 10 Home/Pro | MODERN | 2015-07-29 | 2025-10-14 | n/a | [Ref](https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro)
+Win10 Ent LTCS 2019 | FIXED | 2018-11-13 | 2024-01-09 | 2029-01-09 | [Ref](https://learn.microsoft.com/en-us/lifecycle/products/windows-10-enterprise-ltsc-2019)
+Windows 11 Home/Pro | MODERN | 2021-10-04 | TBC | n/a | [Ref](https://learn.microsoft.com/en-us/lifecycle/products/windows-11-home-and-pro)
+Win11 Ent/Educ | MODERN | 2021-10-04 | TBC | n/a | [Ref](https://learn.microsoft.com/en-us/lifecycle/products/windows-11-enterprise-and-education)
+
+NOTE: Windows 10 was the last desktop version to have a 32-bit variant, 2008 was the last server one.
