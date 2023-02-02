@@ -12,6 +12,7 @@ Welcome to the openjdk-infrastructure wiki!
 * [[Colocation]]
 * [[Bastillion]] setup docs
 * [[Ansible AWX]] setup docs.
+* [[End of support date for OS distributions]]
 
 # Nagios Monitoring
 
