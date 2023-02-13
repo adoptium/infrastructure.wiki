@@ -18,6 +18,18 @@ Version | Kernel | glibc | release date | end of support | extended support
 22.10 | - | 2.35 | 2022-10 | 2023-06 | n/a
 23.04 | - | 2.36 | 2023-04 | 2024-12 | n/a
 
+## Fedora
+
+No LTS, new releases scheduled for fourth Tuesday of April and October (Not fixed though). Supported for ~13 months
+- Upstream details: https://docs.fedoraproject.org/en-US/releases/
+
+Version | Kernel | glibc | release date | end of support
+--- | --- | --- | --- | ---
+28 | - | 2.27 | 2018-05 | 
+36 | - | 2.35 | 2022-05 |
+37 | - | 2.35 | 2022-11 |
+38 | - | 2.37 | 2023-04 |
+
 # AIX
 - Upstream details https://www.ibm.com/support/pages/aix-support-lifecycle-information
 - Show info `oslevel -s` or `oslevel -r` to show current level.
