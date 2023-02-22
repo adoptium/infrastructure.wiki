@@ -1,22 +1,40 @@
 This page lists the end-of-support dates for different distributions which we use at the project. Each section should provide a link to the upstream master source, and also, where possible, list the cadence to indicate how often new releases come out
 
 # Linux
+
+## CentOS (Temurin's primary build distribution)
+
+Upstream details: https://wiki.centos.org/About/Product
+
+Version | Kernel | glibc | release date | end of updates | end of maintenance
+--- | --- | --- | --- | --- | ---
+6 | 2.6.32 | 2.12 | |  | 2020-11-30
+7 | 3.10.0 | 2.17 | | 2020-08-06 | 2024-06-30
+8 | 4.18.0 | 2.28 | | 2021-12-31 | [2021-12-31](https://www.centos.org/centos-linux-eol/)
+8 stream | - | - | 2024-05-31 | 2024-05-31 
+
 ## Ubuntu
 
 - POLICY: 6-monthly releases in April and September of each year (previews available ~3 months before), every fourth one (Even numbered years in April) is designated an LTS which has five years of regular support and 10 years of extended (including for community-maintained apps) Non-LTS are supported for nine months
 - Upstream details: https://ubuntu.com/about/release-cycle | https://ubuntu.com/kernel/lifecycle
 - Show info `cat /etc/lsb-release && uname -r && dpkg -l | grep libc-bin`
 
+Version | Kernel | glibc | release date | end of support | extended support
+--- | --- | --- | --- | --- | ---
+18.04 (Bionic) | 4.15 | 2.27 | 2018-04 | 2023-03 | 2028-03
+20.04 (Focal) | 5.4 | 2.31 | 2020-04 | 2025-03 | 2030-03
+22.04 (Jammy) | 5.15 | 2.35 | 2022-04 | 2027-03 | 2032-03
+22.10 (Kinetic) | - | 2.35 | 2022-10 | 2023-06 | n/a
+23.04 | - | 2.36 | 2023-04 | 2024-12 | n/a
+
 ## Debian
 - Upstream details: https://wiki.debian.org/LTS
 
-Version | Kernel | glibc | release date | end of support | extended support
+Version | Kernel | glibc | release date | LTS start | LTS end
 --- | --- | --- | --- | --- | ---
-18.04 | 4.15 | 2.27 | 2018-04 | 2023-03 | 2028-03
-20.04 | 5.4 | 2.31 | 2020-04 | 2025-03 | 2030-03
-22.04 | 5.15 | 2.35 | 2022-04 | 2027-03 | 2032-03
-22.10 | - | 2.35 | 2022-10 | 2023-06 | n/a
-23.04 | - | 2.36 | 2023-04 | 2024-12 | n/a
+9 (Stretch) | - | 2.36 | | | 2022-06-30 | 
+10 (Buster) | - | - |  | 2022-08-01 | 2024-06-30
+11 (Bullseye) | - | - |  | 2024-07 (TBC) | 2026-06 (TBC)
 
 ## Fedora
 
@@ -26,7 +44,8 @@ No LTS, new releases scheduled for fourth Tuesday of April and October (Not fixe
 Version | Kernel | glibc | release date | end of support
 --- | --- | --- | --- | ---
 28 | - | 2.27 | 2018-05 | 
-36 | - | 2.35 | 2022-05 |
+33 | 5.15.0 | 2.27 | 2018-05 | 
+36 | 5.17.12 | 2.35 | 2022-05 |
 37 | - | 2.35 | 2022-11 |
 38 | - | 2.37 | 2023-04 |
 
