@@ -13,6 +13,19 @@ Version | Kernel | glibc | release date | end of updates | end of maintenance
 8 | 4.18.0 | 2.28 | | 2021-12-31 | [2021-12-31](https://www.centos.org/centos-linux-eol/)
 8 stream | - | - | 2024-05-31 | 2024-05-31 
 
+## RHEL (Build distribution for Linux/s390x)
+
+Upstream details: https://access.redhat.com/product-life-cycles/?product=Red%20Hat%20Enterprise%20Linux,OpenShift%20Container%20Platform%204
+POLICY: Minor releases are planned every six months through Full Support Phases. For RHEL8 and 9 the last point release will be 8.10 and 9.10.
+
+Version | Kernel | glibc | release date | full support | Maint.support | Extended support
+--- | --- | --- | --- | --- | --- | ---
+6 | 2.6.32 | 2.12 | 2010-11-10 | 2016-05-10 | 2017-05-10 | 2024-06-30
+7 | 3.10.0 | 2.17 | 2014-06-10 | 2019-08-06 | 2024-06-30 | 2026-06-30
+8 | 4.18.0 | 2.28 | 2019-05-07 | 2024-05-31 | 2029-05-31 | 2031-05-31
+9 | - | - | 2022-05-18 | 2027-05-31 | 2032-05-31 | 2034-05-31
+
+
 ## Ubuntu
 
 - POLICY: 6-monthly releases in April and September of each year (previews available ~3 months before), every fourth one (Even numbered years in April) is designated an LTS which has five years of regular support and 10 years of extended (including for community-maintained apps) Non-LTS are supported for nine months
