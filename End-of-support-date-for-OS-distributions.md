@@ -108,3 +108,15 @@ Windows 11 Home/Pro | MODERN | 2021-10-04 | TBC | n/a | [Ref](https://learn.micr
 Win11 Ent/Educ | MODERN | 2021-10-04 | TBC | n/a | [Ref](https://learn.microsoft.com/en-us/lifecycle/products/windows-11-enterprise-and-education)
 
 NOTE: Windows 10 was the last desktop version to have a 32-bit variant, 2008 was the last server one.
+
+# Solaris
+
+Official data (requires support ID): https://support.oracle.com/knowledge/Sun%20Microsystems/1001343_1.html
+Unofficial data (used in this table): https://computernewb.com/wiki/Oracle_Solaris_End_of_Life_Date
+
+Version | Release date | End of support
+--- | --- | ---
+10 | 2005-01-31 | 2024-01-01
+11GA | 2011-11-09 | -
+11.3 | 2015-10-26 | 2024-01-01
+11.4 | 2018-08-28 | 2034-11-01
