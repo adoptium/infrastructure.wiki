@@ -74,6 +74,21 @@ Version | kernel | glibc | release date | end of support | extended support
 15SP2 | 5.3.18 | 2.26 | 2020-07-21 | 2021-12-31 | 2024-12-31
 15SP4 | - | - | 2022-06-21 | 6m after SP5 | TBD
 
+## Alpine Linux
+
+Upstream details: https://alpinelinux.org/releases/ ([Archive for older release dates](https://wiki.alpinelinux.org/wiki/Older_releases))
+
+No fixed release cycle but a snapshot is taken every six months and will get security updates for around two years. That means that there are several releases supported in parallel. Only the latest release will get bug fixes other than security. There are no LTS versions.
+
+Release | Release date | End of security support
+--- | --- | ---
+3.13 | 2021-01-14 | 2022-11-01
+3.14 | 2021-06-15 | 2023-05-01
+3.15 | 2021-11-24 | 2023-11-01
+3.16 | 2022-05-23 | 2024-05-23
+3.17 | 2022-11-22 | 2024-11-22
+
+
 # AIX
 - Upstream details https://www.ibm.com/support/pages/aix-support-lifecycle-information
 - Show info `oslevel -s` or `oslevel -r` to show current level.
