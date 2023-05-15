@@ -48,7 +48,7 @@ Version | Kernel | glibc | release date | LTS start | LTS end
 9 (Stretch) | - | 2.36 | | | 2022-06-30 | 
 10 (Buster) | - | - |  | 2022-08-01 | 2024-06-30
 11 (Bullseye) | - | - |  | 2024-07 (TBC) | 2026-06 (TBC)
-
+12 (Bookworm) | - | - | 2023-06-10 | - | -
 ## Fedora
 
 No LTS, new releases scheduled for fourth Tuesday of April and October (Not fixed though). Supported for ~13 months
