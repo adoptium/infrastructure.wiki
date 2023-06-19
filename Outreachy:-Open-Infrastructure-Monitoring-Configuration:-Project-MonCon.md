@@ -42,6 +42,6 @@ configuration files. In addition the creation of a tool to validate and report e
 
 ## Participants
 
-Intern: Lumu
+Intern: [Lumu](https://www.linkedin.com/in/christopher-lumu1/)
 
 Mentors: Scott Fryer, Haroon Khel, Shelley Lambert
