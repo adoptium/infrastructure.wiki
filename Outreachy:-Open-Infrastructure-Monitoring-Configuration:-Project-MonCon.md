@@ -22,24 +22,29 @@ Nagios is a configurable server monitoring tool, monitoring elements such as con
 ### Month 2
 
 - Improve the nagios playbooks for the server configuration as required,
-- Update the main infrastructure ansible playbooks for windows to do any necessary installation and configuration,and then finally testing and
-deploying all of this.
+- Update the main infrastructure ansible playbooks for windows to do any necessary installation and configuration,and then finally testing and deploying all of this.
 - Automate the creation of the nagios configuration for these windows machines, ie creating hostgroups, services etc.
 
 ### Month 3
 - Automate Installation & Configuration Of Nagios Nodes
   - Update server related global config files
   - Automate the Nagios server side configuration, by utilizing a script/scripts to handle the creation, and manipulation of the server side
-configuration files. In addition the creation of a tool to validate and report errors in those files.
-  - Identify additional monitoring tasks, and automate adding them via ansible.
+configuration files.
+  - Provide a template based configuration system for creating the Nagios Server configuration for each node Nagios is installed on, so that this can be used to add future hosts to Nagios with a minimum of effort.
+
 
 - Update documentation, and necessary automation improvements we find as we worked through the first two months of the term.
 
 ### Final submission of Project MonCon 
 - End of term: March 3, 2023 
 
+## Project Outputs
 
-
+GitHub : https://github.com/adoptium/infrastructure/tree/master/ansible/playbooks/nagios
+Blog Post 1 : https://adoptium.net/blog/2023/03/adoptium-infrastructure-management-with-nagios/
+YouTube 1 : https://www.youtube.com/watch?v=Dr8ymWV-pow
+Blog Post 2 : https://adoptium.net/blog/2023/06/adoptium-automated-deployment-of-nagios/
+YouTube 2 : https://www.youtube.com/watch?v=XDHsK1UT58w
 ## Participants
 
 Intern: [Lumu](https://www.linkedin.com/in/christopher-lumu1/)
