@@ -34,6 +34,7 @@ Version | Kernel | glibc | release date | full support | Maint.support | Extende
 
 Version | Kernel | glibc | release date | end of support | extended support
 --- | --- | --- | --- | --- | ---
+16.04 (Trusty) | - | 2.23 | 2016-04 | 2021-05 | 2026-03
 18.04 (Bionic) | 4.15 | 2.27 | 2018-04 | 2023-05 | 2028-03
 20.04 (Focal) | 5.4 | 2.31 | 2020-04 | 2025-03 | 2030-03
 22.04 (Jammy) | 5.15 | 2.35 | 2022-04 | 2027-03 | 2032-03
