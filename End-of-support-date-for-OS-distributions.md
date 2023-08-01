@@ -65,7 +65,7 @@ Version | Kernel | glibc | release date | end of support
 38 | - | 2.37 | 2023-04 |
 
 ## SuSE Linux Enterprise Server (SLES)
-- Upstream deatils: https://www.suse.com/lifecycle#suse-linux-enterprise-server-12
+- Upstream details: https://www.suse.com/lifecycle#suse-linux-enterprise-server-12
 
 Version | kernel | glibc | release date | end of support | extended support
 --- | --- | --- | --- | --- | ---
@@ -74,7 +74,7 @@ Version | kernel | glibc | release date | end of support | extended support
 12SP5 | 4.12.42 | 2.22 | 2019-12-09 | 2024-10-31 | 2027-10-31
 [15 GA](https://www.suse.com/lifecycle#suse-linux-enterprise-server-15) | - | - | 2018-07-16 | 2019-12-31 | 2022-12-31
 15SP2 | 5.3.18 | 2.26 | 2020-07-21 | 2021-12-31 | 2024-12-31
-15SP4 | - | - | 2022-06-21 | 6m after SP5 | TBD
+15SP3-SP5 | - | 2.31 | 2022-06-21 | 6m after SP5 | TBD
 
 ## Alpine Linux
 
