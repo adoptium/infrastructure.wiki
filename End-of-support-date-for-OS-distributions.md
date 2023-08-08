@@ -46,7 +46,9 @@ Version | Kernel | glibc | release date | end of support | extended support
 
 Version | Kernel | glibc | release date | LTS start | LTS end
 --- | --- | --- | --- | --- | ---
-9 (Stretch) | - | 2.24 | | | 2022-06-30 | 
+7 (Wheezy) | - | 2.13 | | 2016-05-26 | 2018-05-31 | [Original Raspbian](https://en.wikipedia.org/wiki/Raspberry_Pi_OS)
+8 (Jessie) | - | 2.19 | | 2018-06-17 | 2020-06-30 | 
+9 (Stretch) | - | 2.24 | | 2020-07-06 | 2022-06-30 | 
 10 (Buster) | - | 2.28 |  | 2022-08-01 | 2024-06-30
 11 (Bullseye) | - | 2.31 |  | 2024-07 (TBC) | 2026-06 (TBC)
 12 (Bookworm) | - | 2.36 | 2023-06-10 | - | -
