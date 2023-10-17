@@ -11,7 +11,8 @@ Version | Kernel | glibc | release date | end of updates | end of maintenance
 6 | 2.6.32 | 2.12 | |  | 2020-11-30
 7 | 3.10.0 | 2.17 | | 2020-08-06 | 2024-06-30
 8 | 4.18.0 | 2.28 | | 2021-12-31 | [2021-12-31](https://www.centos.org/centos-linux-eol/)
-8 stream | - | - | 2024-05-31 | 2024-05-31 
+8 stream | - | 2.28 | 2024-05-31 | 2024-05-31 
+9 stream | - | 2.34 | 2021-12-03 | 2027-05-31
 
 ## RHEL (Build distribution for Linux/s390x)
 
@@ -40,6 +41,7 @@ Version | Kernel | glibc | release date | end of support | extended support
 22.04 (Jammy) | 5.15 | 2.35 | 2022-04 | 2027-03 | 2032-03
 22.10 (Kinetic) | - | 2.35 | 2022-10 | 2023-06 | n/a
 23.04 | - | 2.36 | 2023-04 | 2024-12 | n/a
+23.10 | - | 2.38 | 2023-10 | - | n/a
 
 ## Debian
 - Upstream details: https://wiki.debian.org/LTS
@@ -65,6 +67,7 @@ Version | Kernel | glibc | release date | end of support
 36 | 5.17.12 | 2.35 | 2022-05 |
 37 | - | 2.35 | 2022-11 |
 38 | - | 2.37 | 2023-04 |
+39 | - | 2.38 | 2023-10 | 2024-11
 
 ## SuSE Linux Enterprise Server (SLES)
 - Upstream details: https://www.suse.com/lifecycle#suse-linux-enterprise-server-12
@@ -91,6 +94,7 @@ Release | Release date | End of security support
 3.15 | 2021-11-24 | 2023-11-01
 3.16 | 2022-05-23 | 2024-05-23
 3.17 | 2022-11-22 | 2024-11-22
+3.18 | 2023-05-09 | 2025-05-09
 
 
 # AIX
