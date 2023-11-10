@@ -127,6 +127,8 @@ For Windows deployments, we have the following template defined:
 
 Schedules are used within AWX to run particular jobs or tasks on a recurring basis. The existing scheduled jobs are used to automate clean-up tasks, and perform a daily automated synchronisation of the ansible inventory ([Link](https://awx2.adoptopenjdk.net/#/inventories/inventory/2/inventory_sources/edit/9/schedules/6?inventory_search=page_size:20;order_by:name&schedule_search=page_size:20;order_by:name)).
 
+Each of our platform playbooks, Unix, Windows and AIX, are scheduled to run on our machines on a weekly basis within AWX. This way the machines are patched regularly and our playbooks are tested for error.
+
 # Vendor_Files
 
 Some of our roles expect to be able to access the `/Vendor_Files` directory for some private information (alternatively it can be sourced from the `secrets` repo for those who have access. For the purposes of AWX, the `/Vendor_Files` directory should be located within the `awx_task` container - use `docker cp` if you need to update something within the container
