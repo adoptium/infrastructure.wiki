@@ -16,15 +16,16 @@ Version | Kernel | glibc | release date | end of updates | end of maintenance
 
 ## RHEL (Build distribution for Linux/s390x)
 
-Upstream details: https://access.redhat.com/product-life-cycles/?product=Red%20Hat%20Enterprise%20Linux,OpenShift%20Container%20Platform%204
-POLICY: Minor releases are planned every six months through Full Support Phases. For RHEL8 and 9 the last point release will be 8.10 and 9.10.
+- Upstream details: https://access.redhat.com/product-life-cycles/?product=Red%20Hat%20Enterprise%20Linux,OpenShift%20Container%20Platform%204
+- POLICY: Minor releases are planned every six months through Full Support Phases. For RHEL8 and 9 the last point release will be 8.10 and 9.10.
+- Current RHEL releases are based on a version of Fedora. These are documented at https://docs.fedoraproject.org/en-US/quick-docs/fedora-and-red-hat-enterprise-linux/index.html and included in this table.
 
-Version | Kernel | glibc | release date | full support | Maint.support | Extended support
---- | --- | --- | --- | --- | --- | ---
-6 | 2.6.32 | 2.12 | 2010-11-10 | 2016-05-10 | 2017-05-10 | 2024-06-30
-7 | 3.10.0 | 2.17 | 2014-06-10 | 2019-08-06 | 2024-06-30 | 2026-06-30
-8 | 4.18.0 | 2.28 | 2019-05-07 | 2024-05-31 | 2029-05-31 | 2031-05-31
-9 | - | - | 2022-05-18 | 2027-05-31 | 2032-05-31 | 2034-05-31
+Version | Kernel | glibc | Fedora base | release date | full support | Maint.support | Extended support
+--- | --- | --- | --- | --- | --- | --- | ---
+6 | 2.6.32 | 2.12 | 12-13 | 2010-11-10 | 2016-05-10 | 2017-05-10 | 2024-06-30
+7 | 3.10.0 | 2.17 | 19-20 | 2014-06-10 | 2019-08-06 | 2024-06-30 | 2026-06-30
+8 | 4.18.0 | 2.28 | 28 | 2019-05-07 | 2024-05-31 | 2029-05-31 | 2031-05-31
+9 | - | - | 34 | 2022-05-18 | 2027-05-31 | 2032-05-31 | 2034-05-31
 
 
 ## Ubuntu
