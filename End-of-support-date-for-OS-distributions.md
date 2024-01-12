@@ -41,8 +41,8 @@ Version | Kernel | glibc | release date | end of support | extended support
 20.04 (Focal) | 5.4 | 2.31 | 2020-04 | 2025-03 | 2030-03
 22.04 (Jammy) | 5.15 | 2.35 | 2022-04 | 2027-03 | 2032-03
 22.10 (Kinetic) | - | 2.35 | 2022-10 | 2023-06 | n/a
-23.04 | - | 2.36 | 2023-04 | 2024-12 | n/a
-23.10 | - | 2.38 | 2023-10 | - | n/a
+23.04 | - | 2.36 | 2023-04 | 2024-01 | n/a
+23.10 | - | 2.38 | 2023-10 | 2024-07 | n/a
 
 ## Debian
 - Upstream details: https://wiki.debian.org/LTS
