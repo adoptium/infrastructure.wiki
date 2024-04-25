@@ -43,6 +43,7 @@ Version | Kernel | glibc | release date | end of support | extended support
 22.10 (Kinetic) | - | 2.35 | 2022-10 | 2023-06 | n/a
 23.04 | - | 2.36 | 2023-04 | 2024-01 | n/a
 23.10 | - | 2.38 | 2023-10 | 2024-07 | n/a
+24.04 (Noble) | | - | 2.39 | 2023-04 | 2028-03 | 2033-04
 
 ## Debian
 - Upstream details: https://wiki.debian.org/LTS
@@ -55,6 +56,7 @@ Version | Kernel | glibc | release date | LTS start | LTS end
 10 (Buster) | - | 2.28 |  | 2022-08-01 | 2024-06-30
 11 (Bullseye) | - | 2.31 |  | 2024-07 (TBC) | 2026-06 (TBC)
 12 (Bookworm) | - | 2.36 | 2023-06-10 | - | -
+13 (Trixie) | - | 2.37 | - | - | - 
 
 ## Fedora
 
@@ -69,6 +71,7 @@ Version | Kernel | glibc | release date | end of support
 37 | - | 2.35 | 2022-11 |
 38 | - | 2.37 | 2023-04 |
 39 | - | 2.38 | 2023-10 | 2024-11
+40 | - | 2.39 | 2024-04 | 2025-05
 
 ## SuSE Linux Enterprise Server (SLES)
 - Upstream details: https://www.suse.com/lifecycle#suse-linux-enterprise-server-12
