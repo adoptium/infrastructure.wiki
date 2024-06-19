@@ -117,9 +117,10 @@ AIX 7.1 TL04 | 2015-12 | 2019-12-31 |
 AIX 7.1 TL05 | 2017-10 | 2023-04-30 | 2023-03-10
 AIX 7.2 TL0 | 2015-12 | 2018-12-31 |
 AIX 7.2 TL4 | 2019-11 | 2022-11-30 |
-AIX 7.2 TL5 | 2020-11 | TBC | 2023-04-28
+AIX 7.2 TL5 | 2020-11 | TBC | 2024-12-12
 AIX 7.3 TL0 | 2021-12 | 2024-12-31 | 2023-03-10
 AIX 7.3 TL1 | 2022-12 | 2025-12-31 | 2023-04-28
+AIX 7.3 TL2 | 2023-11 | 2026-11-31 | 2025-02-07
 
 # Windows
 - Lifecycle policy: https://learn.microsoft.com/en-us/lifecycle/faq/windows TL;DR: Fixed is minimum 5 years of standard support
