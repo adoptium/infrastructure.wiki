@@ -1,4 +1,6 @@
 # Ubuntu server setup:
+<details>
+<summary>Old pre-Kubernetes process</summary>
 
 - `apt-get update`
 - `apt install git docker.io python3-pip libffi-dev`
@@ -27,6 +29,34 @@ You may receive a deprecation error concerning the `docker_service` module used 
 Once ansible is running, connect to it on the standard SSL port (443)
 
 TBC since some of this has been moved: Some of the playbooks we use reference the `/Vendor_Files` directory. This needs to be present in the `ansible/awx_task` docker container: Put the `Vendor_Files` directory on the host and run `docker cp Vendor_Files awx_task:/Vendor_Files`
+</details>
+
+[Even older documentation](https://github.com/adoptium/infrastructure/blob/fcb6021ff1afbd3ff208586217929ae2f38f8225/ansible/ansible-tower.md)
+
+Installation steps:
+
+1. Run the installation script from https://get.k3s.io/ as root with --write-kubeconfig-mode 644 as a parameter
+2. `apt install git make`
+3. useradd -m awx
+4. chgrp awx /etc/rancher/k3s/k3s.yaml
+5. Edit /etc/systemd/system/k3s.service to add --write-kubeconfig-mode=640 to the startup command (Note it may be possible to https://github.com/k3s-io/k3s/issues/389#issuecomment-503616742)
+5. Add export KUBECONFIG=/etc/rancher/k3s/k3s.yaml to awx's .bashrc
+
+As the awx user:
+
+1. git checkout https://github.com/ansible/awx-operator -b 2.19.1 (Latest version at the time of writing)
+2. cd awx-operator
+3. make deploy 2>&1 | tee awx-deploy.log
+4. Create kustomization.yaml as per [the docs](https://ansible.readthedocs.io/projects/awx-operator/en/latest/installation/basic-install.html) then run `kubectl apply -k .`
+5. Create awx-adoptium.yaml (e.g. copy from awx-demo.yml), reference it from kustomization.yml in the resources section after the github line and run kubectl apply -k . again.
+6. Run kubectl logs -f deployments/awx-operator-controller-manager -c awx-manager -n awx to check deployment status or kubectl -n awx get pods to see what has been created. For any problems, kubectl describe pod ... may be useful. It should complete in about 15 minutes.
+7. Run kubectl get secret awx-adoptium-admin-password -n awx -o jsonpath='{.data.password}' | base64 --decode to get the password for the admin user, and kubectl -n awx get service to determine the port number fo the awx-adoptium-service or kubectl -n awx get all to get more information about the deployment.
+8.Get /Vendor_Files into the container - Login, go to Settings -> Jobs Settings -> EDIT and add "/Vendor_Files:/Vendor_Files:O" to the Paths to expose to isolated jobs section. Then ensure that Expose host paths for Container Group is checked. [doc link 1](https://ansible.readthedocs.io/projects/awx/en/latest/userguide/execution_environments.html) [doc link 2](https://docs.ansible.com/automation-controller/4.1.1/html/administration/isolation_variables.html)
+
+Further notes:
+- [collections/requirements.yml](https://github.com/adoptium/infrastructure/blob/master/collections/requirements.yml)in the repository ensures that the `community.general` and `community.windows` galaxy collections are available
+- bastillion needs to be configured to put the (now passphrase-enabled) key on all of the target machines
+- SSL is configured via the `ingress_type: ingress` options on k3s.Various references for setting this up are in [this comment](https://github.com/adoptium/infrastructure/issues/3339#issuecomment-1943690932)
 
 # Setting up the configuration
 
@@ -89,8 +119,8 @@ Credentials allow AWX to connect to other systems. We will need at least one ssh
 
 For Windows machiens we need to authenticate with a password. Since our passwords are different across each machine we create a credential which will prompt on each template deployment as follows:
 
-- NAME: `Windows credentia`
-- DESCRIPTION: Select pasword on launch
+- NAME: `Windows credential`
+- DESCRIPTION: Select password on launch
 - ORGANISATION: AdoptOpenJDK
 - CREDENTIAL TYPE: Machine
 - USERNAME: Administrator
