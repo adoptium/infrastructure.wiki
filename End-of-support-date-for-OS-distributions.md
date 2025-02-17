@@ -62,17 +62,19 @@ Version | Kernel | glibc | release date | LTS start | LTS end
 ## Fedora
 
 No LTS, new releases scheduled for fourth Tuesday of April and October (Not fixed though). Supported for ~13 months
-- Upstream details: https://docs.fedoraproject.org/en-US/releases/
+- Upstream details: https://docs.fedoraproject.org/en-US/releases/ and https://docs.fedoraproject.org/en-US/releases/eol/
 
 Version | Kernel | glibc | release date | end of support
 --- | --- | --- | --- | ---
-28 | - | 2.27 | 2018-05 | 
-33 | 5.15.0 | 2.27 | 2018-05 | 
-36 | 5.17.12 | 2.35 | 2022-05 |
-37 | - | 2.35 | 2022-11 |
-38 | - | 2.37 | 2023-04 |
-39 | - | 2.38 | 2023-10 | 2024-11
+27 | - | 2.27 | | 2018-11-30
+28 | - | 2.27 | 2018-05 | 2019-05-28 
+33 | 5.15.0 | 2.27 | 2018-05 | 2021-11-30
+36 | 5.17.12 | 2.35 | 2022-05 | 2023-05-16
+37 | - | 2.35 | 2022-11 | 2023-12-05
+38 | - | 2.37 | 2023-04 | 2024-05-21
+39 | - | 2.38 | 2023-10 | 2024-11-26
 40 | - | 2.39 | 2024-04 | 2025-05
+
 
 ## SuSE Linux Enterprise Server (SLES)
 - Upstream details: https://www.suse.com/lifecycle#suse-linux-enterprise-server-12
