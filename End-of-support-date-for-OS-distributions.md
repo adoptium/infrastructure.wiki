@@ -26,8 +26,7 @@ Version | Kernel | glibc | Fedora base | release date | full support | Maint.sup
 7 | 3.10.0 | 2.17 | 19-20 | 2014-06-10 | 2019-08-06 | 2024-06-30 | 2026-06-30
 8 | 4.18.0 | 2.28 | 28 | 2019-05-07 | 2024-05-31 | 2029-05-31 | 2031-05-31
 9 | - | - | 34 | 2022-05-18 | 2027-05-31 | 2032-05-31 | 2034-05-31
-10 | - | - | 40 | 2025-??-?? | | | 
-
+10 | 6.12.0 | 2.39- | 40 | 2025-05-20 | 2030-05-20 | 2035-05-20 | 2037-05-20
 
 ## Ubuntu
 
@@ -57,7 +56,7 @@ Version | Kernel | glibc | release date | LTS start | LTS end
 10 (Buster) | - | 2.28 |  | 2022-08-01 | 2024-06-30
 11 (Bullseye) | - | 2.31 |  | 2024-07 (TBC) | 2026-06 (TBC)
 12 (Bookworm) | - | 2.36 | 2023-06-10 | - | -
-13 (Trixie) | - | 2.37 | - | - | - 
+13 (Trixie) | 6.12 | 2.37 | 2025-08-09 | - | - 
 
 ## Fedora
 
@@ -74,7 +73,8 @@ Version | Kernel | glibc | release date | end of support
 38 | - | 2.37 | 2023-04 | 2024-05-21
 39 | - | 2.38 | 2023-10 | 2024-11-26
 40 | - | 2.39 | 2024-04 | 2025-05
-
+41 | - |      | 2024-10 |
+42 | 6.15.7 | 2.41 | 2025-04 |
 
 ## SuSE Linux Enterprise Server (SLES)
 - Upstream details: https://www.suse.com/lifecycle#suse-linux-enterprise-server-12
@@ -104,7 +104,8 @@ Release | Release date | End of security support
 3.18 | 2023-05-09 | 2025-05-09
 3.19 | 2023-12-07 | 2025-11-01
 3.20 | 2024-05-22 | 2026-04-01
-
+3.21 | 2024-12-05 | 2026-11-01
+3.22 | 2025-05-30 | 2027-05-01
 
 # AIX
 - Upstream details https://www.ibm.com/support/pages/aix-support-lifecycle-information
