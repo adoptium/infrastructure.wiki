@@ -75,6 +75,7 @@ Version | Kernel | glibc | release date | end of support
 40 | - | 2.39 | 2024-04 | 2025-05
 41 | - |      | 2024-10 |
 42 | 6.15.7 | 2.41 | 2025-04 |
+43 | 6.17.7 | 2.42 | 2025-10-28 | 
 
 ## SuSE Linux Enterprise Server (SLES)
 - Upstream details: https://www.suse.com/lifecycle#suse-linux-enterprise-server-12
