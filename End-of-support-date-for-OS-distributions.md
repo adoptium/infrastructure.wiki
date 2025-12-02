@@ -19,6 +19,7 @@ Version | Kernel | glibc | release date | end of updates | end of maintenance
 - Upstream details: https://access.redhat.com/product-life-cycles/?product=Red%20Hat%20Enterprise%20Linux,OpenShift%20Container%20Platform%204
 - POLICY: Minor releases are planned every six months through Full Support Phases. For RHEL8 and 9 the last point release will be 8.10 and 9.10 (So 5 years of normal support, another 5 extended). New major releases are targeted for every three years.
 - Current RHEL releases are based on a version of Fedora. These are documented at https://docs.fedoraproject.org/en-US/quick-docs/fedora-and-red-hat-enterprise-linux/index.html and included in this table.
+- See also the hardware generation information for RHEL at https://access.redhat.com/articles/rhel-limits
 
 Version | Kernel | glibc | Fedora base | release date | full support | Maint.support | Extended support
 --- | --- | --- | --- | --- | --- | --- | ---
