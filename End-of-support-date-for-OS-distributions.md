@@ -13,6 +13,7 @@ Version | Kernel | glibc | release date | end of updates | end of maintenance
 8 | 4.18.0 | 2.28 | | 2021-12-31 | [2021-12-31](https://www.centos.org/centos-linux-eol/)
 8 stream | - | 2.28 | 2024-05-31 | 2024-05-31 
 9 stream | - | 2.34 | 2021-12-03 | 2027-05-31
+10 stream | 6.12.0 | 2.39 | 2024-12-12 | 
 
 ## RHEL (Build distribution for Linux/s390x)
 
@@ -27,7 +28,7 @@ Version | Kernel | glibc | Fedora base | release date | full support | Maint.sup
 7 | 3.10.0 | 2.17 | 19-20 | 2014-06-10 | 2019-08-06 | 2024-06-30 | 2026-06-30
 8 | 4.18.0 | 2.28 | 28 | 2019-05-07 | 2024-05-31 | 2029-05-31 | 2031-05-31
 9 | - | - | 34 | 2022-05-18 | 2027-05-31 | 2032-05-31 | 2034-05-31
-10 | 6.12.0 | 2.39- | 40 | 2025-05-20 | 2030-05-20 | 2035-05-20 | 2037-05-20
+10 | 6.12.0 | 2.39 | 40 | 2025-05-20 | 2030-05-20 | 2035-05-20 | 2037-05-20
 
 ## Ubuntu
 
@@ -45,6 +46,7 @@ Version | Kernel | glibc | release date | end of support | extended support
 23.04 | - | 2.36 | 2023-04 | 2024-01 | n/a
 23.10 | - | 2.38 | 2023-10 | 2024-07 | n/a
 24.04 (Noble) | 6.8 | 2.39 | 2023-04 | 2028-03 | 2033-04
+25.10 (Quokka) | 6.17 | 2.42 | 2025-10 | 2026-07 | n/a
 
 ## Debian
 - Upstream details: https://wiki.debian.org/LTS
@@ -108,6 +110,7 @@ Release | Release date | End of security support
 3.20 | 2024-05-22 | 2026-04-01
 3.21 | 2024-12-05 | 2026-11-01
 3.22 | 2025-05-30 | 2027-05-01
+3.23 | 2025-12-03 | 2027-11-01
 
 # AIX
 - Upstream details https://www.ibm.com/support/pages/aix-support-lifecycle-information
