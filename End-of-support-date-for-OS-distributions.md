@@ -47,6 +47,7 @@ Version | Kernel | glibc | release date | end of support | extended support
 23.10 | - | 2.38 | 2023-10 | 2024-07 | n/a
 24.04 (Noble) | 6.8 | 2.39 | 2023-04 | 2028-03 | 2033-04
 25.10 (Quokka) | 6.17 | 2.42 | 2025-10 | 2026-07 | n/a
+26.04 (Resolute) | 7.0 | 2.43 | 2026-10 | 2031-05 | 2036-05
 
 ## Debian
 - Upstream details: https://wiki.debian.org/LTS
