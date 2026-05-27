@@ -3,3 +3,8 @@ This project proposes the development of an AI-powered log analysis assistant de
 Beyond detection, the system will suggest potential root causes and actionable remediation steps by mapping observed failures to known issue patterns, documentation, and prior resolutions within the project ecosystem. The solution will integrate seamlessly into existing CI/CD pipelines and infrastructure environments, offering both automated reporting and on-demand analysis via a simple interface or API, ultimately reducing manual debugging effort, improving system reliability, and enabling faster incident response for large-scale distributed systems such as those used in Adoptium.
 
 Mentors: Scott Fryer, Haroon Khel, Andrew Leonard, Shelley Lambert
+Students: Samuel Yuan, Marcus White, Faisal Toosan, Yuchen Zhou, Hani Murtaza, Aashka Shah
+
+
+Related GitHub EPICS/issues:
+TBD
