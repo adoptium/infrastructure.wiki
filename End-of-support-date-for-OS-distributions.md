@@ -6,14 +6,14 @@ This page lists the end-of-support dates for different distributions which we us
 
 Upstream details: https://wiki.centos.org/About/Product
 
-Version | Kernel | glibc | release date | end of updates | end of maintenance
---- | --- | --- | --- | --- | ---
-6 | 2.6.32 | 2.12 | |  | 2020-11-30
-7 | 3.10.0 | 2.17 | | 2020-08-06 | 2024-06-30
-8 | 4.18.0 | 2.28 | | 2021-12-31 | [2021-12-31](https://www.centos.org/centos-linux-eol/)
-8 stream | - | 2.28 | 2024-05-31 | 2024-05-31 
-9 stream | - | 2.34 | 2021-12-03 | 2027-05-31
-10 stream | 6.12.0 | 2.39 | 2024-12-12 | 
+Version | Kernel | glibc | gcc | release date | end of updates | end of maintenance
+--- | --- | --- | --- | --- | --- | ---
+6 | 2.6.32 | 2.12 |  | |  | 2020-11-30
+7 | 3.10.0 | 2.17 | 4.8.5 | | 2020-08-06 | 2024-06-30
+8 | 4.18.0 | 2.28 | | | 2021-12-31 | [2021-12-31](https://www.centos.org/centos-linux-eol/)
+8 stream | - | 2.28 |  | 2024-05-31 | 2024-05-31 
+9 stream | - | 2.34 | 11.5.0 | 2021-12-03 | 2027-05-31
+10 stream | 6.12.0 | 14.4.1 | 2.39 | 2024-12-12 | 
 
 ## RHEL (Build distribution for Linux/s390x)
 
@@ -36,18 +36,20 @@ Version | Kernel | glibc | Fedora base | release date | full support | Maint.sup
 - Upstream details: https://ubuntu.com/about/release-cycle | https://ubuntu.com/kernel/lifecycle
 - Show info `cat /etc/lsb-release && uname -r && dpkg -l | grep libc-bin`
 
-Version | Kernel | glibc | release date | end of support | extended support
---- | --- | --- | --- | --- | ---
-16.04 (Trusty) | - | 2.23 | 2016-04 | 2021-05 | 2026-03
-18.04 (Bionic) | 4.15 | 2.27 | 2018-04 | 2023-05 | 2028-03
-20.04 (Focal) | 5.4 | 2.31 | 2020-04 | 2025-03 | 2030-03
-22.04 (Jammy) | 5.15 | 2.35 | 2022-04 | 2027-03 | 2032-03
-22.10 (Kinetic) | - | 2.35 | 2022-10 | 2023-06 | n/a
-23.04 | - | 2.36 | 2023-04 | 2024-01 | n/a
-23.10 | - | 2.38 | 2023-10 | 2024-07 | n/a
-24.04 (Noble) | 6.8 | 2.39 | 2023-04 | 2028-03 | 2033-04
-25.10 (Quokka) | 6.17 | 2.42 | 2025-10 | 2026-07 | n/a
-26.04 (Resolute) | 7.0 | 2.43 | 2026-10 | 2031-05 | 2036-05
+Version | Kernel | glibc | gcc | release date | end of support | extended support
+--- | --- | --- | --- | --- | --- | ---
+16.04 (Trusty) | - | 2.23 |  | 2016-04 | 2021-05 | 2026-03
+18.04 (Bionic) | 4.15 | 2.27 | 7.4 | 2018-04 | 2023-05 | 2028-03
+20.04 (Focal) | 5.4 | 2.31 | 9.3 | 2020-04 | 2025-03 | 2030-03
+22.04 (Jammy) | 5.15 | 2.35 | 11.2 | 2022-04 | 2027-03 | 2032-03
+22.10 (Kinetic) | - | 2.35 |  | 2022-10 | 2023-06 | n/a
+23.04 | - | 2.36 |  | 2023-04 |  | 2024-01 | n/a
+23.10 | - | 2.38 |  | 2023-10 |  | 2024-07 | n/a
+24.04 (Noble) | 6.8 | 2.39 | 13.2 | 2023-04 | 2028-03 | 2033-04
+25.10 (Quokka) | 6.17 | 2.42 |  | 2025-10 | 2026-07 | n/a
+26.04 (Resolute) | 7.0 | 2.43 |  | 2026-10 | 2031-05 | 2036-05
+
+To check gcc version run `apt-get -y update && apt-cache policy gcc`
 
 ## Debian
 - Upstream details: https://wiki.debian.org/LTS
@@ -67,19 +69,22 @@ Version | Kernel | glibc | release date | LTS start | LTS end
 No LTS, new releases scheduled for fourth Tuesday of April and October (Not fixed though). Supported for ~13 months
 - Upstream details: https://docs.fedoraproject.org/en-US/releases/ and https://docs.fedoraproject.org/en-US/releases/eol/
 
-Version | Kernel | glibc | release date | end of support
---- | --- | --- | --- | ---
-27 | - | 2.27 | | 2018-11-30
-28 | - | 2.27 | 2018-05 | 2019-05-28 
-33 | 5.15.0 | 2.27 | 2018-05 | 2021-11-30
-36 | 5.17.12 | 2.35 | 2022-05 | 2023-05-16
-37 | - | 2.35 | 2022-11 | 2023-12-05
-38 | - | 2.37 | 2023-04 | 2024-05-21
-39 | - | 2.38 | 2023-10 | 2024-11-26
-40 | - | 2.39 | 2024-04 | 2025-05
-41 | - |      | 2024-10 |
-42 | 6.15.7 | 2.41 | 2025-04 |
-43 | 6.17.7 | 2.42 | 2025-10-28 | 
+Version | Kernel | glibc | gcc | release date | end of support
+--- | --- | --- | --- | --- | ---
+27 | - | 2.27 |  | | 2018-11-30
+28 | - | 2.27 |  | 2018-05 | 2019-05-28 
+33 | 5.15.0 | 2.27 |  | 2018-05 | 2021-11-30
+36 | 5.17.12 | 2.35 |  | 2022-05 | 2023-05-16
+37 | - | 2.35 |  | 2022-11 | 2023-12-05
+38 | - | 2.37 | 13.2.1 | 2023-04 | 2024-05-21
+39 | - | 2.38 |  | 2023-10 | 2024-11-26
+40 | - | 2.39 | 14.2.1 | 2024-04 | 2025-05
+41 | - |      | 14.3.1 | 2024-10 |
+42 | 6.15.7 | 2.41 | 15.2.1 | 2025-04 |
+43 | 6.17.7 | 2.42 | 15.2.1 | 2025-10-28 | 
+44 | 6.17.7 | 2.42 | 15.2.1 | 2025-10-28 | 
+
+To check gcc version run `dnf list gcc [--showduplicates]`
 
 ## SuSE Linux Enterprise Server (SLES)
 - Upstream details: https://www.suse.com/lifecycle#suse-linux-enterprise-server-12
