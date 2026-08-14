@@ -13,7 +13,7 @@ Version | Kernel | glibc | gcc | release date | end of updates | end of maintena
 8 | 4.18.0 | 2.28 | | | 2021-12-31 | [2021-12-31](https://www.centos.org/centos-linux-eol/)
 8 stream | - | 2.28 |  | 2024-05-31 | 2024-05-31 
 9 stream | - | 2.34 | 11.5.0 | 2021-12-03 | 2027-05-31
-10 stream | 6.12.0 | 14.4.1 | 2.39 | 2024-12-12 | 
+10 stream | 6.12.0 | 2.39 | 14.4.1 | 2024-12-12 | 
 
 ## RHEL (Build distribution for Linux/s390x)
 
